@@ -21,7 +21,7 @@ class LinkedList:
             self.size += 1
             return
 
-    def remove(self, value):
+    def delete(self, value):
         before = None
         temp = self.head
         while True:
@@ -55,21 +55,22 @@ class LinkedList:
             print(temp.value)
             temp = temp.next_node
 
-list = LinkedList()
-list.append("apple")
-list.append("banana")
-list.append("orange")
-list.append("mango")
-list.append("pineapple")
+list_obj = LinkedList()
+list_obj.append("apple")
+list_obj.append("banana")
+list_obj.append("orange")
+list_obj.append("mango")
+list_obj.append("pineapple")
 
-list.display()
-list.remove("orange")
+list_obj.display()
+list_obj.delete("orange")
 print("+++++++++++++++++++++++++++++++++++++++++")
-list.display()
+list_obj.display()
 print("++++++++++++++++++++++++++++++++++++++++++")
 item_to_search = "Kana"
-item = list.search(item_to_search)
+item = list_obj.search(item_to_search)
 if item is not None:
     print(item.value)
 else:
     print(item_to_search + " is not found")
+
